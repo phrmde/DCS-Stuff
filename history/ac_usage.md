@@ -12,6 +12,9 @@
 | F/A-18C Lot 20     | 1990             | 1990–2010             | 2022 (USMC)        | Modernste C-Version mit Upgrades        |
 | A-4E-C             | 1962             | 1965–1975             | 1980er (US)        | Leichter Jagdbomber, Trägerbetrieb      |
 | A-6E               | 1971             | 1975–1995             | 1997 (USN)         | Allwetter-Bomber, Deep Strike, Trägerbetrieb      |
+| A-10A (Flaming Cliffs) | 1977 | 1980er – Mitte der 2000er | schrittweise Umrüstung auf A-10C bis Anfang der 2010er | Erdkampfflugzeug für Luftnahunterstützung (CAS) und Panzerbekämpfung |
+| A-10C Warthog | 2007 | späte 2000er – frühe 2010er (früher Rüststand) | schrittweise modernisiert | CAS und vorgeschobene Fliegerleitung aus der Luft (FAC-A), digitales Cockpit und Zielbehälter |
+| A-10C II Tank Killer | 2007 (A-10C), 2013 erster Einsatz mit Helmvisier | 2010er – 2020er | – | Späterer A-10C-Rüststand für CAS und FAC-A, mit Scorpion-Helmvisier und lasergelenkten APKWS-Raketen |
 | F-4E-45MC          | 1972             | 1975–1990             | 1996 (USAF)        | Jagdbomber, CAS, Abfang                 |
 | F-16A              | 1978             | 1980–1995             | >2010 (Export)     | Leichtes Mehrzweckkampfflugzeug         |
 | F-16AM             | 1997 (MLU)       | 2000–heute            | –                  | Modernisierter F-16A (NATO)             |
