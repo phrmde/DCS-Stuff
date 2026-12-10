@@ -1,94 +1,75 @@
-### Usage of Aircraft Carrier
+# US-Träger und ihre eingeschifften Staffeln
 
+Jede datierte Zeile beschreibt eine einzelne Einsatzfahrt. Für eine historische DCS-Mission lassen sich Träger, Einsatzraum, Staffeln und Leitwerkskennung (Tailcode) aus derselben Zeile übernehmen. Die Auswahl umfasst F-14, F/A-18, A-6, S-3 und E-2. Ein Strich in einer Flugzeugspalte bedeutet, dass auf dieser Fahrt keine Staffel dieses Musters eingeschifft war. Rufnamen im Missionsbriefing können vom Schiffsnamen oder Spitznamen abweichen.
 
 ## 1970s
 
-| Träger       | Flotte     | Nickname bzw. Callsign | Einsatzgebiet(e)             | Airwings mit F-14                              | Airwings mit F/A-18 |
-|--------------|------------|-------------------------|-------------------------------|------------------------------------------------|---------------------|
-| CV-59 Forrestal | 2nd Fleet / 6th Fleet | Forrestal / "Forrest"         | Atlantik, Mittelmeer, später auch Pazifik      | VF-14 (F-14A), VF-32 (F-14A) ab 1974            | –                   |
-| CVN-71 Theodore Roosevelt | –          | –                       | –                             | –                                              | –                   |
-| CVN-72 Abraham Lincoln     | –          | –                       | –                             | –                                              | –                   |
-| CVN-73 George Washington   | –          | –                       | –                             | –                                              | –                   |
-| CVN-75 Harry S. Truman     | –          | –                       | –                             | –                                              | –                   |
-
-Hinweis:
-
-- Nur CV-59 Forrestal war in den 1970er Jahren im Einsatz.
-- Die CVN-71 bis CVN-75 sind alle post-1980s Nimitz-Class Carrier und wurden erst ab den späten 1980ern bzw. 1990ern in Dienst gestellt.
-- F/A-18A/C war in den 1970ern noch nicht im Einsatz (Indienststellung 1983/1987).
-- Die F-14 wurde ab 1974 auf Forrestal eingesetzt
-
-
+| Träger | Flotte / Verlegung | Name / Spitzname bzw. Rufname | Einsatzgebiet | Fahrt · Air Wing (Tailcode) | F-14 | F/A-18 | A-6 Intruder | S-3 Viking | E-2 Hawkeye |
+|---|---|---|---|---|---|---|---|---|---|
+| CV-59 Forrestal | 2nd / 6th Fleet | Forrestal | Nordatlantik, Mittelmeer | 1978 · CVW-17 (AA) | – | – | VA-85 (A-6E / KA-6D) | VS-30 (S-3A) | VAW-116 (E-2B) |
+| CVN-71 Theodore Roosevelt | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-72 Abraham Lincoln | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-73 George Washington | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-74 John C. Stennis | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-75 Harry S. Truman | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
 
 ## 1980s
 
-| Träger       | Flotte     | Nickname bzw. Callsign | Einsatzgebiet(e)             | Airwings mit F-14                                         | Airwings mit F/A-18                   |
-|--------------|------------|-------------------------|-------------------------------|-----------------------------------------------------------|---------------------------------------|
-| CV-59 Forrestal | 2nd / 6th Fleet | "Forrest"               | Atlantik, Mittelmeer, Karibik    | VF-11 (F-14A), VF-31 (F-14A)                              | –                                     |
-| CVN-71 Theodore Roosevelt | 2nd Fleet | "Rough Rider"          | Nordatlantik, Mittelmeer         | VF-14 (F-14A), VF-32 (F-14A)                              | – (F/A-18 erst ab 1990 auf CVN-71)    |
-| CVN-72 Abraham Lincoln     | –          | –                       | –                             | –                                                         | –                                     |
-| CVN-73 George Washington   | –          | –                       | –                             | –                                                         | –                                     |
-| CVN-75 Harry S. Truman     | –          | –                       | –                             | –                                                         | –                                     |
-
-Anmerkungen:
-
-- CVN-71 wurde 1986 in Dienst gestellt, aber ihre erste Einsatzfahrt fand erst 1989 statt.
-- CVN-72, CVN-73, und CVN-75 waren in den 1980ern noch nicht im aktiven Einsatz.
-- Die F/A-18A wurde ab Mitte der 1980er bei der US Navy eingeführt, war aber zunächst auf älteren Trägern wie der USS Coral Sea und USS Midway im Einsatz. Auf CVN-71 erst ab den 1990ern.
-  
-
+| Träger | Flotte / Verlegung | Name / Spitzname bzw. Rufname | Einsatzgebiet | Fahrt · Air Wing (Tailcode) | F-14 | F/A-18 | A-6 Intruder | S-3 Viking | E-2 Hawkeye |
+|---|---|---|---|---|---|---|---|---|---|
+| CV-59 Forrestal | Atlantic Fleet | Forrestal | Mittelmeer, Indischer Ozean, Nordatlantik | 1988 · CVW-6 (AE) | VF-11 (F-14A), VF-31 (F-14A) | – | VA-176 (A-6E / KA-6D) | VS-28 (S-3A) | VAW-122 (E-2C) |
+| CVN-71 Theodore Roosevelt | Atlantic Fleet | Rough Rider | Mittelmeer | 1988/89 · CVW-8 (AJ) | VF-41 (F-14A), VF-84 (F-14A) | VFA-15 (F/A-18A), VFA-87 (F/A-18A) | VA-35 (A-6E), VA-36 (A-6E) | VS-24 (S-3A) | VAW-124 (E-2C) |
+| CVN-72 Abraham Lincoln | – | – | Indienststellung 1989, erste Einsatzfahrt 1991 | – | – | – | – | – | – |
+| CVN-73 George Washington | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-74 John C. Stennis | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
+| CVN-75 Harry S. Truman | – | – | Noch nicht in Dienst | – | – | – | – | – | – |
 
 ## 1990s
 
-| Träger       | Flotte     | Nickname bzw. Callsign | Einsatzgebiet(e)                     | Airwings mit F-14                                       | Airwings mit F/A-18                             |
-|--------------|------------|-------------------------|---------------------------------------|---------------------------------------------------------|-------------------------------------------------|
-| CV-59 Forrestal | 2nd Fleet | "Forrest"               | Mittelmeer, Nordatlantik (bis 1993)    | VF-31 (F-14A), VF-11 (F-14A)                            | VFA-132, VFA-137 (F/A-18A/C) teils bei Übungen  |
-| CVN-71 Theodore Roosevelt | 2nd Fleet | "Rough Rider"          | Mittelmeer, Rotes Meer, Persischer Golf | VF-84 (F-14A), VF-41 (F-14A), später VF-102 (F-14B)    | VFA-15, VFA-87 (F/A-18C)                         |
-| CVN-72 Abraham Lincoln     | Pacific Fleet | "Lincoln"              | Pazifik, Indischer Ozean, Nahost        | VF-213 (F-14A), VF-114 (F-14A)                          | VFA-25, VFA-113 (F/A-18C)                         |
-| CVN-73 George Washington   | Atlantic Fleet | "Chariot"              | Mittelmeer, Adria, später Japan         | VF-1 (F-14A), VF-2 (F-14A), später VF-103 (F-14B)       | VFA-81, VFA-86 (F/A-18C)                          |
-| CVN-75 Harry S. Truman     | Atlantic Fleet | "Lone Warrior"         | Ausbildung, Mittelmeer (ab 1998)         | VF-32 (F-14B)                                           | VFA-37, VFA-105 (F/A-18C)                         |
-
-Anmerkungen:
-
-- CV-59 Forrestal wurde 1993 außer Dienst gestellt, hatte aber in den frühen 90ern noch klassische Air Wings mit F-14A.
-- In den 1990ern war die Kombination F-14A/B und F/A-18C typisch für CVNs.
-- Die Träger CVN-71 bis CVN-75 waren alle ab den 1990ern vollständig in Betrieb.
-- Die F-14 wurde zunehmend durch F/A-18C ersetzt, blieb aber dominierend bei den Jagdgeschwadern.
-  
-
+| Träger | Flotte / Verlegung | Name / Spitzname bzw. Rufname | Einsatzgebiet | Fahrt · Air Wing (Tailcode) | F-14 | F/A-18 | A-6 Intruder | S-3 Viking | E-2 Hawkeye |
+|---|---|---|---|---|---|---|---|---|---|
+| CV-59 Forrestal | Atlantic Fleet | Forrestal | Mittelmeer | 1991 · CVW-6 (AE) | VF-11 (F-14A), VF-31 (F-14A) | VFA-132 (F/A-18A), VFA-137 (F/A-18A) | VA-176 (A-6E) | VS-28 (S-3B) | VAW-122 (E-2C) |
+| CVN-71 Theodore Roosevelt | Atlantic Fleet | Rough Rider | Mittelmeer, Rotes Meer, Persischer Golf | 1990/91 · CVW-8 (AJ) | VF-41 (F-14A), VF-84 (F-14A) | VFA-15 (F/A-18A), VFA-87 (F/A-18A) | VA-65 (A-6E), VA-36 (A-6E) | VS-24 (S-3B) | VAW-124 (E-2C) |
+| CVN-72 Abraham Lincoln | Pacific Fleet | Lincoln | Westpazifik, Indischer Ozean, Persischer Golf | 1991 · CVW-11 (NH) | VF-114 (F-14A), VF-213 (F-14A) | VFA-22 (F/A-18C), VFA-94 (F/A-18C) | VA-95 (A-6E / KA-6D) | VS-29 (S-3B) | VAW-117 (E-2C) |
+| CVN-73 George Washington | Atlantic Fleet | Chariot | Mittelmeer, Persischer Golf | 1994 · CVW-7 (AG) | VF-143 (F-14B), VF-142 (F-14B) | VFA-136 (F/A-18C), VFA-131 (F/A-18C) | VA-34 (A-6E) | VS-31 (S-3B) | VAW-121 (E-2C) |
+| CVN-74 John C. Stennis | Atlantik → Pazifik | Stennis | Mittelmeer, Persischer Golf, Westpazifik | 1998 · CVW-7 (AG) | VF-143 (F-14B), VF-11 (F-14B) | VFA-136 (F/A-18C), VFA-131 (F/A-18C) | – | VS-31 (S-3B) | VAW-121 (E-2C) |
+| CVN-75 Harry S. Truman | – | – | Indienststellung 1998, erste Einsatzfahrt 2000 | – | – | – | – | – | – |
 
 ## 2000s
 
-| Träger       | Flotte         | Nickname bzw. Callsign | Einsatzgebiet(e)                        | Airwings mit F-14                                           | Airwings mit F/A-18                               |
-|--------------|----------------|-------------------------|------------------------------------------|-------------------------------------------------------------|---------------------------------------------------|
-| CV-59 Forrestal | –              | –                       | – (außer Dienst seit 1993)               | –                                                           | –                                                 |
-| CVN-71 Theodore Roosevelt | Atlantic Fleet | "Rough Rider"          | Mittelmeer, Arabischer Golf, Operation Enduring Freedom | VF-14, VF-41 (F-14A/B bis ca. 2002), danach keine F-14     | VFA-15, VFA-87 (F/A-18C), später F/A-18E/F         |
-| CVN-72 Abraham Lincoln     | Pacific Fleet  | "Lincoln"              | Pazifik, Indischer Ozean, Operation Iraqi Freedom         | VF-31, VF-213 (F-14D bis ca. 2005)                          | VFA-115, VFA-113 (F/A-18C/E), später Super Hornet  |
-| CVN-73 George Washington   | Atlantic/Pacific | "Chariot"              | WestPac, später Forward Deployed (Japan ab 2008)          | VF-103 (F-14B bis ca. 2004)                                | VFA-86, VFA-136 (F/A-18C/E)                         |
-| CVN-75 Harry S. Truman     | Atlantic Fleet   | "Lone Warrior"         | Mittelmeer, Arabischer Golf                               | VF-32 (F-14B bis 2005), dann keine F-14                    | VFA-37, VFA-105 (F/A-18C/E)                         |
-
-Anmerkungen:
-
-- Letzter regulärer F-14-Einsatz: 2006, als VF-31 von der USS Theodore Roosevelt zurückkehrte.
-- F/A-18E/F (Super Hornet) ersetzte zunehmend F-14 und F/A-18C.
-- Die CVN-73 wurde 2008 nach Japan verlegt, was das Einsatzprofil stark veränderte.
-- In den frühen 2000ern fuhren Träger mehrfach Einsätze in OEF (Afghanistan) und OIF (Irak).
-  
-
+| Träger | Flotte / Verlegung | Name / Spitzname bzw. Rufname | Einsatzgebiet | Fahrt · Air Wing (Tailcode) | F-14 | F/A-18 | A-6 Intruder | S-3 Viking | E-2 Hawkeye |
+|---|---|---|---|---|---|---|---|---|---|
+| CV-59 Forrestal | – | – | Außer Dienst seit 1993 | – | – | – | – | – | – |
+| CVN-71 Theodore Roosevelt | Atlantic Fleet | Rough Rider | Mittelmeer, Persischer Golf | 2005/06 · CVW-8 (AJ) | VF-31 (F-14D), VF-213 (F-14D) | VFA-15 (F/A-18C), VFA-87 (F/A-18C) | – | VS-24 (S-3B) | VAW-124 (E-2C) |
+| CVN-72 Abraham Lincoln | Pacific Fleet | Lincoln | Westpazifik, Indischer Ozean, Persischer Golf | 2000/01 · CVW-14 (NK) | VF-31 (F-14D) | VFA-25 (F/A-18C), VFA-113 (F/A-18C), VFA-115 (F/A-18C) | – | VS-35 (S-3B) | VAW-113 (E-2C) |
+| CVN-73 George Washington | Atlantic Fleet | Chariot | Atlantik, Mittelmeer, Persischer Golf | 2004 · CVW-7 (AG) | VF-143 (F-14B), VF-11 (F-14B) | VFA-136 (F/A-18C), VFA-131 (F/A-18C) | – | VS-31 (S-3B) | VAW-121 (E-2C) |
+| CVN-74 John C. Stennis | Pacific Fleet | Stennis | Westpazifik, Indischer Ozean, Persischer Golf | 2001/02 · CVW-9 (NG) | VF-211 (F-14A) | VMFA-314 (F/A-18C), VFA-146 (F/A-18C), VFA-147 (F/A-18C) | – | VS-33 (S-3B) | VAW-112 (E-2C) |
+| CVN-75 Harry S. Truman | Atlantic Fleet | Lone Warrior | Mittelmeer, Arabisches Meer | 2000/01 · CVW-3 (AC) | VF-32 (F-14B) | VMFA-312 (F/A-18C), VFA-37 (F/A-18C), VFA-105 (F/A-18C) | – | VS-22 (S-3B) | VAW-126 (E-2C) |
 
 ## 2010s
 
-| Träger       | Flotte         | Nickname bzw. Callsign | Einsatzgebiet(e)                                 | Airwings mit F-14 | Airwings mit F/A-18                                     |
-|--------------|----------------|-------------------------|---------------------------------------------------|-------------------|---------------------------------------------------------|
-| CV-59 Forrestal | –              | –                       | – (außer Dienst seit 1993, verschrottet 2015)     | –                 | –                                                       |
-| CVN-71 Theodore Roosevelt | Pacific Fleet  | "Rough Rider"          | Pazifik, Südchinesisches Meer, Arabischer Golf    | –                 | VFA-22, VFA-113, VFA-94, VFA-154 (F/A-18E/F, Growler EA-18G) |
-| CVN-72 Abraham Lincoln     | Pacific Fleet  | "Lincoln"              | Pazifik, Nahost, Weltumfahrt 2011–2012            | –                 | VFA-2, VFA-34, VFA-151, VFA-137 (F/A-18E/F, EA-18G)       |
-| CVN-73 George Washington   | Pacific Fleet  | "Chariot"              | Forward Deployed Naval Forces (Japan)             | –                 | VFA-27, VFA-102, VFA-115, VFA-195 (F/A-18E/F, EA-18G)     |
-| CVN-75 Harry S. Truman     | Atlantic Fleet | "Lone Warrior"         | Mittelmeer, Arabischer Golf, Nordatlantik         | –                 | VFA-11, VFA-81, VFA-83, VFA-136 (F/A-18E/F, EA-18G)       |
+| Träger | Flotte / Verlegung | Name / Spitzname bzw. Rufname | Einsatzgebiet | Fahrt · Air Wing (Tailcode) | F-14 | F/A-18 | A-6 Intruder | S-3 Viking | E-2 Hawkeye |
+|---|---|---|---|---|---|---|---|---|---|
+| CV-59 Forrestal | – | – | Außer Dienst seit 1993 | – | – | – | – | – | – |
+| CVN-71 Theodore Roosevelt | Pacific Fleet | Rough Rider | Westpazifik, Arabisches Meer | 2017/18 · CVW-17 (NA) | – | VFA-22 (F/A-18F), VMFA-312 (F/A-18C), VFA-113 (F/A-18E), VFA-94 (F/A-18F) | – | – | VAW-116 (E-2C) |
+| CVN-72 Abraham Lincoln | Pazifik → Atlantik | Lincoln | Westpazifik, Arabisches Meer, Mittelmeer | 2011/12 · CVW-2 (NE) | – | VFA-2 (F/A-18F), VFA-137 (F/A-18E), VFA-151 (F/A-18C), VFA-34 (F/A-18C) | – | – | VAW-116 (E-2C) |
+| CVN-73 George Washington | Pacific Fleet | Chariot | Westpazifik (ab Yokosuka) | Mai–Juli 2012 · CVW-5 (NF) | – | VFA-102 (F/A-18F), VFA-27 (F/A-18E), VFA-115 (F/A-18E), VFA-195 (F/A-18E) | – | – | VAW-115 (E-2C) |
+| CVN-74 John C. Stennis | Pacific Fleet | Stennis | Westpazifik | 2016 · CVW-9 (NG) | – | VFA-41 (F/A-18F), VFA-14 (F/A-18E), VFA-97 (F/A-18E), VFA-151 (F/A-18E) | – | – | VAW-112 (E-2C) |
+| CVN-75 Harry S. Truman | Atlantic Fleet | Lone Warrior | Mittelmeer | April–Juli 2018 · CVW-1 (AB) | – | VFA-11 (F/A-18F), VFA-211 (F/A-18F), VFA-136 (F/A-18E), VFA-81 (F/A-18E) | – | – | VAW-126 (E-2D) |
 
-Anmerkungen:
+## Hinweise zur Missionsgestaltung
 
-- F-14 war vollständig ausgemustert, keine Staffel flog mehr Tomcats im aktiven Dienst.
-- Alle Träger operierten mit Super Hornet Staffeln (F/A-18E/F) und Growlers (EA-18G).
-- Die Air Wings bestanden i. d. R. aus vier Strike Fighter Squadrons, einem Electronic Attack Squadron (VAQ) und weiteren Unterstützern.
-- CVN-73 war bis 2015 fest in Japan stationiert, danach Werftzeit zur Midlife Refuel/Complex Overhaul.
+- **Forrestal 1978:** VF-11 und VF-74 flogen F-4J Phantom II. Zur selben Fahrt gehören die E-2B der VAW-116 und die S-3A der VS-30. 1988 fuhr die Forrestal bereits mit F-14A und E-2C.
+- **John C. Stennis:** Indienststellung im Dezember 1995, erste Einsatzfahrt 1998 mit CVW-7 (AG). Für diese Fahrt passt eine S-3B der VS-31 zusammen mit einer E-2C der VAW-121. Die VAQ-140 flog EA-6B Prowler für die elektronische Kampfführung. Eine A-6E-Staffel war auf dieser Fahrt nicht an Bord.
+- **Rollen und Varianten:** VA bezeichnet hier die A-6-Angriffs-, VS die S-3- und VAW die E-2-Frühwarnstaffeln. KA-6D bezeichnet die Tankervariante der Intruder. Wenn ein DCS-Szenario eine E-2C als Ersatz für eine historische E-2B oder E-2D verwendet, lässt sich diese Abweichung im Briefing kennzeichnen.
+- **Letzte Tomcat-Fahrt:** Für 2005/06 auf der Theodore Roosevelt gehören die F-14D der VF-31 und VF-213 zur selben Fahrt wie VS-24 und VAW-124.
+
+Die George Washington war ab 2008 bis 2015 in Japan stationiert. Auf anderen Fahrten desselben Trägers konnten sowohl das Air Wing als auch die Flugzeugvarianten wechseln.
+
+## Quellen
+
+- [Naval History and Heritage Command – Carrier and Air Wing Deployments and Composition, 1991–2005](https://www.history.navy.mil/research/histories/naval-aviation-history/carrier-air-wing-deployments.html)
+- [U.S. Navy – Geschichte der VAW-116 und Übergang von E-2B auf E-2C](https://www.airpac.navy.mil/Organization/Airborne-Command-Control-Squadron-VAW-116/About-Us/History/)
+- [U.S. Navy – Indienststellung der John C. Stennis](https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?Article=3833552&ModuleId=523&PortalId=1)
+- [Wings Aviation – CVW-6 und die Hornet-Varianten der Forrestal](https://www.wings-aviation.ch/24-Naval-Wings/1963/CVW-06.htm) · [Staffel- und Musterwechsel der Theodore Roosevelt](https://www.wings-aviation.ch/22-USNavy-Carrier/Fleet-Carrier/71/USS-T-Roosevelt.htm)
+- Einsatzfahrten und Staffelverzeichnisse nach Träger: [CV-59 Forrestal](https://www.navysite.de/cvn/cv59deploy.htm) · [CVN-71 Theodore Roosevelt](https://www.navysite.de/cvn/cvn71deploy.htm) · [CVN-72 Abraham Lincoln](https://www.navysite.de/cvn/cvn72deploy.htm) · [CVN-73 George Washington](https://www.navysite.de/cvn/cvn73deploy.htm) · [CVN-74 John C. Stennis](https://www.navysite.de/cvn/cvn74deploy.htm) · [CVN-75 Harry S. Truman](https://www.navysite.de/cvn/cvn75deploy.htm)
